@@ -6,20 +6,19 @@ permalink: /events
 
 The following events are currently scheduled.
 
-- 11/23: Troop meeting
 - 11/29: PLC Meeting @ Church
 - 11/30: Troop meeting
 - 12/4 - 12/6: Boomers vs Zoomers
 - 12/7: Troop meeting
 - 12/14: Troop meeting
-- 12/21: Troop meeting
+- 12/21: Holiday Party!!
 - 12/28: Troop meeting
 
 2027 Events!
 
 - 1/15 - 1/17: Klondike
-- Feb: Ski Trip
-- 2/15: PLC Elections
+- Feb: Skiing Day Trip, First Aid Meet
+- 2/8: PLC Elections
 - 3/9: Pack 67 Crossover Ceremony
 - 3/12-3/14: Gaming Campout
 - 4/9-4/11: Advancement Campout
