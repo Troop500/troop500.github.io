@@ -6,6 +6,7 @@ permalink: /events
 
 The following events are currently scheduled.
 
+- 12/20: PLC Meeting 7:30pm @ Church
 - 12/21: Holiday Party!!
 - 12/28: Troop meeting
 
