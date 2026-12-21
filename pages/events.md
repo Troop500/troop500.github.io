@@ -6,14 +6,14 @@ permalink: /events
 
 The following events are currently scheduled.
 
-- 12/20: PLC Meeting 7:30pm @ Church
 - 12/21: Holiday Party!!
 - 12/28: Troop meeting
 
 2027 Events!
 
 - 1/15 - 1/17: Klondike
-- Feb: Skiing Day Trip, First Aid Meet
+- 2/13: Skiing Day Trip
+- Feb: First Aid Meet
 - 2/8: PLC Elections
 - 3/9: Pack 67 Crossover Ceremony
 - 3/12-3/14: Gaming Campout
